@@ -1,3 +1,6 @@
 estructuras\TablaHash$Nodo.class
 estructuras\TablaHash.class
+redes\Ruta.class
+redes\TablaRuteo.class
+redes\SimuladorRouter.class
 estructuras\Diccionario.class

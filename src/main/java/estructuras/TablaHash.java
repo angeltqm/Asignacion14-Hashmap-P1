@@ -1,6 +1,8 @@
 package estructuras;
 
 import java.util.LinkedList;
+import java.util.List;
+import java.util.ArrayList;
 
 /**
  * Implementacion de tabla hash con encadenamiento separado . Soporta tipos
@@ -177,6 +179,18 @@ public class TablaHash<K, V> implements Diccionario<K, V> {
                 put(nodo.key, nodo.value); //Recalcula indices automaticamente
             }
         }
-
+    }
+    /**
+     * Necesario para iterar sobre las redes en la tabla de ruteo
+     * @return una lista con todas las claves almacenadas
+     */
+    public List<K> keySet(){
+        List<K> claves = new ArrayList<>();
+        for (LinkedList<Nodo> bucket : tabla){
+            for (Nodo nodo : bucket){
+                claves.add(nodo.key);
+            }
+        }
+        return claves;
     }
 }
